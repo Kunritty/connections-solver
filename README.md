@@ -4,7 +4,8 @@
 
 Exploration of a BERT-based model and tuned LLM to solve real NYT Connections puzzle and artificially generated puzzles. Artificial puzzes will be generated with an LLM pipeline.
 
-
+## Writeup
+[Final Writeup PDF](Niche%20-%20Final%20Project%20Report.pdf)
 
 ## Important References:
 
